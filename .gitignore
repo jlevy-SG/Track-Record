@@ -1,0 +1,31 @@
+# Input remittance files (may contain sensitive data)
+_input/
+*.xls
+
+# Log files
+_logs/
+
+# Workbook copies and backups
+Track Record*.xlsx
+*_backup_*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
